@@ -97,6 +97,15 @@ LIMIT
 ```
 
 ---
+## Sample Outputs
+
+### Market Order
+
+See: screenshots/market_order.png
+
+### Limit Order
+
+See: screenshots/limit_order.png
 
 ## Assumptions
 
